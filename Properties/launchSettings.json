@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "UTMmarket": {
+      "commandName": "Project",
+      "environmentVariables": {
+        "DOTNET_ENVIRONMENT": "Development"
+      }
+    }
+  }
+}

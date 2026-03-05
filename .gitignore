@@ -1,0 +1,13 @@
+[Bb]in/
+[Oo]bj/
+.vs/
+.user/
+*.user
+*.suo
+*.userprefs
+.idea/
+.vscode/
+appsettings.Development.json
+appsettings.Local.json
+*.db
+*.log
